@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Main Logo Banner -->
-<img src="./public/thikana-logo-animated.svg" width="100%" alt="Thikana — Powered by Octesy v1.1.5" />
+<img src="./public/thikana-banner.svg" width="100%" alt="Thikana — Powered by Octesy v1.1.5" />
 
 <!-- Animated Typing Tagline -->
 <a href="#">
