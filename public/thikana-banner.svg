@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" fill="none" role="img" aria-label="Thikana — Powered by Octesy · Smart Apartment &amp; Society Suite">
+  <defs>
+    <!-- Deep emerald-obsidian canvas -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070E0C"/>
+      <stop offset="50%" stop-color="#0C1714"/>
+      <stop offset="100%" stop-color="#070E0C"/>
+    </linearGradient>
+
+    <!-- Primary emerald radial aura behind building emblem -->
+    <radialGradient id="emeraldGlow" cx="600" cy="118" r="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ambient cyan & warm gold corner glows -->
+    <radialGradient id="cyanGlow" cx="230" cy="85" r="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="970" cy="295" r="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5A93C" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#E5A93C" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Hairline gradient rule -->
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#0EA5E9" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.9"/>
+      <stop offset="72%" stop-color="#E5A93C" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#E5A93C" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Tower gradients -->
+    <linearGradient id="centerTowerGrad" x1="600" y1="62" x2="600" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="sideTowerGrad" x1="0" y1="84" x2="0" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+
+    <!-- Subtle architectural blueprint dot grid -->
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#34D399" fill-opacity="0.06"/>
+    </pattern>
+
+    <!-- Soft drop shadow -->
+    <filter id="towerShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+
+    <clipPath id="frameClip">
+      <rect x="4" y="4" width="1192" height="372" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .tower-float {
+      animation: floatTower 5.2s ease-in-out infinite;
+      transform-origin: 600px 120px;
+    }
+    .wing-left {
+      animation: swayLeft 5.2s ease-in-out infinite;
+      transform-origin: 545px 144px;
+    }
+    .wing-right {
+      animation: swayRight 5.2s ease-in-out infinite;
+      transform-origin: 655px 144px;
+    }
+    .gate-ring-1 { animation: gatePulse 4.8s ease-out 0.0s infinite; transform-origin: 600px 120px; }
+    .gate-ring-2 { animation: gatePulse 4.8s ease-out 1.6s infinite; transform-origin: 600px 120px; }
+    .gate-ring-3 { animation: gatePulse 4.8s ease-out 3.2s infinite; transform-origin: 600px 120px; }
+
+    .win-a { animation: winGlow 3.6s ease-in-out 0.0s infinite; }
+    .win-b { animation: winGlow 3.6s ease-in-out 0.9s infinite; }
+    .win-c { animation: winGlow 3.6s ease-in-out 1.8s infinite; }
+    .glow-pulse { animation: auraBreath 5.2s ease-in-out infinite; }
+
+    @keyframes floatTower {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes swayLeft {
+      0%, 100% { transform: translateX(0px) translateY(0px); }
+      50% { transform: translateX(-3px) translateY(2px); }
+    }
+    @keyframes swayRight {
+      0%, 100% { transform: translateX(0px) translateY(0px); }
+      50% { transform: translateX(3px) translateY(2px); }
+    }
+    @keyframes gatePulse {
+      0% { transform: scale(0.68); opacity: 0.42; }
+      100% { transform: scale(1.52); opacity: 0; }
+    }
+    @keyframes winGlow {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.42; }
+    }
+    @keyframes auraBreath {
+      0%, 100% { opacity: 0.8; }
+      50% { opacity: 1; }
+    }
+
+    /* Continuous looping typewriter animation for "Thikana" (5.2s cycle) */
+    .tw-char {
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 68px;
+      font-weight: 800;
+      opacity: 0;
+    }
+    .tw-1 { animation: show1 5.2s steps(1, end) infinite; }
+    .tw-2 { animation: show2 5.2s steps(1, end) infinite; }
+    .tw-3 { animation: show3 5.2s steps(1, end) infinite; }
+    .tw-4 { animation: show4 5.2s steps(1, end) infinite; }
+    .tw-5 { animation: show5 5.2s steps(1, end) infinite; }
+    .tw-6 { animation: show6 5.2s steps(1, end) infinite; }
+    .tw-7 { animation: show7 5.2s steps(1, end) infinite; }
+
+    @keyframes show1 { 0%, 92% { opacity: 0; } 5%, 91.9% { opacity: 1; } }
+    @keyframes show2 { 0%, 88% { opacity: 0; } 10%, 87.9% { opacity: 1; } }
+    @keyframes show3 { 0%, 84% { opacity: 0; } 15%, 83.9% { opacity: 1; } }
+    @keyframes show4 { 0%, 80% { opacity: 0; } 20%, 79.9% { opacity: 1; } }
+    @keyframes show5 { 0%, 76% { opacity: 0; } 25%, 75.9% { opacity: 1; } }
+    @keyframes show6 { 0%, 72% { opacity: 0; } 30%, 71.9% { opacity: 1; } }
+    @keyframes show7 { 0%, 68% { opacity: 0; } 35%, 67.9% { opacity: 1; } }
+
+    .tw-cursor-track {
+      animation: cursorMove 5.2s steps(1, end) infinite;
+    }
+    .tw-cursor-blink {
+      animation: cursorBlink 0.9s steps(2, start) infinite;
+    }
+
+    @keyframes cursorMove {
+      0%   { transform: translateX(468px); }
+      5%   { transform: translateX(513px); }
+      10%  { transform: translateX(553px); }
+      15%  { transform: translateX(574px); }
+      20%  { transform: translateX(613px); }
+      25%  { transform: translateX(652px); }
+      30%  { transform: translateX(693px); }
+      35%  { transform: translateX(735px); }
+      68%  { transform: translateX(693px); }
+      72%  { transform: translateX(652px); }
+      76%  { transform: translateX(613px); }
+      80%  { transform: translateX(574px); }
+      84%  { transform: translateX(553px); }
+      88%  { transform: translateX(513px); }
+      92%  { transform: translateX(468px); }
+      100% { transform: translateX(468px); }
+    }
+    @keyframes cursorBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; }
+      .tw-char { opacity: 1 !important; }
+      .tw-cursor-track { transform: translateX(735px); }
+    }
+  </style>
+
+  <!-- Clipped Banner Surface -->
+  <g clip-path="url(#frameClip)">
+    <rect x="4" y="4" width="1192" height="372" rx="24" fill="url(#bgGrad)"/>
+    <rect x="4" y="4" width="1192" height="372" fill="url(#dotGrid)"/>
+    <rect x="4" y="4" width="1192" height="372" fill="url(#emeraldGlow)" class="glow-pulse"/>
+    <rect x="4" y="4" width="1192" height="372" fill="url(#cyanGlow)"/>
+    <rect x="4" y="4" width="1192" height="372" fill="url(#goldGlow)"/>
+
+    <!-- Top accent hairline -->
+    <rect x="4" y="4" width="1192" height="2" fill="url(#lineGrad)" opacity="0.7"/>
+
+    <!-- Radiating smart-gate security rings -->
+    <circle cx="600" cy="120" r="88" stroke="#10B981" stroke-width="1.25" stroke-opacity="0.45" class="gate-ring-1"/>
+    <circle cx="600" cy="120" r="88" stroke="#0EA5E9" stroke-width="1.1" stroke-opacity="0.34" class="gate-ring-2"/>
+    <circle cx="600" cy="120" r="88" stroke="#E5A93C" stroke-width="1.0" stroke-opacity="0.28" class="gate-ring-3"/>
+
+    <!-- Centered Multi-Flat Apartment & Smart Gate Emblem -->
+    <g class="tower-float" filter="url(#towerShadow)">
+      <!-- Left residential wing -->
+      <g class="wing-left">
+        <rect x="524" y="96" width="42" height="80" rx="10" fill="url(#sideTowerGrad)" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.2"/>
+        <rect x="534" y="110" width="10" height="10" rx="2.5" fill="#A7F3D0" class="win-b"/>
+        <rect x="534" y="128" width="10" height="10" rx="2.5" fill="#FDE68A" class="win-a"/>
+        <rect x="534" y="146" width="10" height="10" rx="2.5" fill="#A7F3D0" class="win-c"/>
+      </g>
+
+      <!-- Right residential wing -->
+      <g class="wing-right">
+        <rect x="634" y="96" width="42" height="80" rx="10" fill="url(#sideTowerGrad)" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.2"/>
+        <rect x="656" y="110" width="10" height="10" rx="2.5" fill="#FDE68A" class="win-c"/>
+        <rect x="656" y="128" width="10" height="10" rx="2.5" fill="#A7F3D0" class="win-a"/>
+        <rect x="656" y="146" width="10" height="10" rx="2.5" fill="#A7F3D0" class="win-b"/>
+      </g>
+
+      <!-- Center primary apartment tower -->
+      <rect x="560" y="64" width="80" height="114" rx="16" fill="url(#centerTowerGrad)"/>
+      <rect x="561" y="65" width="78" height="112" rx="15" stroke="#ECFDF5" stroke-opacity="0.42" stroke-width="1.4"/>
+
+      <!-- Illuminated multi-flat windows -->
+      <rect x="576" y="84" width="18" height="13" rx="3.5" fill="#06281E" fill-opacity="0.72" class="win-a"/>
+      <rect x="606" y="84" width="18" height="13" rx="3.5" fill="#FEF3C7" fill-opacity="0.92" class="win-b"/>
+
+      <rect x="576" y="106" width="18" height="13" rx="3.5" fill="#FEF3C7" fill-opacity="0.90" class="win-c"/>
+      <rect x="606" y="106" width="18" height="13" rx="3.5" fill="#06281E" fill-opacity="0.72" class="win-a"/>
+
+      <rect x="576" y="128" width="18" height="13" rx="3.5" fill="#06281E" fill-opacity="0.72" class="win-b"/>
+      <rect x="606" y="128" width="18" height="13" rx="3.5" fill="#06281E" fill-opacity="0.72" class="win-c"/>
+
+      <!-- Smart society entrance arch -->
+      <path d="M587 178V157C587 149.82 592.82 144 600 144C607.18 144 613 149.82 613 157V178H587Z" fill="#05231A"/>
+      <circle cx="600" cy="158" r="3" fill="#E5A93C"/>
+
+      <!-- Subtle baseline plaza strip -->
+      <rect x="514" y="176" width="172" height="3.5" rx="1.75" fill="#34D399" fill-opacity="0.55"/>
+    </g>
+
+    <!-- Continuous Typewriter Wordmark: "Thikana" -->
+    <g aria-label="Thikana">
+      <text x="492" y="272" text-anchor="middle" fill="#F2FBF7" class="tw-char tw-1">T</text>
+      <text x="533" y="272" text-anchor="middle" fill="#F2FBF7" class="tw-char tw-2">h</text>
+      <text x="563" y="272" text-anchor="middle" fill="#F2FBF7" class="tw-char tw-3">i</text>
+      <text x="594" y="272" text-anchor="middle" fill="#10B981" class="tw-char tw-4">k</text>
+      <text x="633" y="272" text-anchor="middle" fill="#10B981" class="tw-char tw-5">a</text>
+      <text x="673" y="272" text-anchor="middle" fill="#10B981" class="tw-char tw-6">n</text>
+      <text x="712" y="272" text-anchor="middle" fill="#10B981" class="tw-char tw-7">a</text>
+
+      <!-- Moving blinking cursor -->
+      <g class="tw-cursor-track">
+        <rect x="0" y="220" width="4.5" height="58" rx="2.25" fill="#E5A93C" class="tw-cursor-blink"/>
+      </g>
+    </g>
+
+    <!-- Clean Centered Subtitle -->
+    <text x="600" y="320" text-anchor="middle" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="500" letter-spacing="0.4" fill="#A7C4BA">
+      Powered by Octesy  •  Smart Apartment &amp; Society Suite  •  v1.0.0
+    </text>
+
+    <!-- Bottom ambient gradient rule -->
+    <rect x="180" y="362" width="840" height="2" rx="1" fill="url(#lineGrad)" opacity="0.55"/>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="4" y="4" width="1192" height="372" rx="24" stroke="#163028" stroke-width="1.5"/>
+</svg>

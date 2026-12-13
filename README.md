@@ -1,14 +1,20 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D6E5E,50:10B981,100:059669&height=210&section=header&text=Thikana&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Powered%20by%20Octesy%20%E2%80%A2%20Smart%20Apartment%20%26%20Society%20Suite%20v1.0.0&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Thikana Header Banner" />
+<!-- Animated SVG Header -->
+<img src="./public/thikana-banner.svg" width="100%" alt="Thikana — Powered by Octesy" />
+
+<br /><br />
 
 <!-- Animated Typing Tagline -->
 <a href="#">
   <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=20&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=1-Tap+Gate+%26+Visitor+Security+for+Dhaka+Apartments;Multi-Flat+Owner+Suite+%26+Auto-Repeating+Monthly+Bills;Interactive+Bar%2C+Trend+Line+%26+Pie+Chart+Analytics;Light+%E2%80%A2+Dark+%E2%80%A2+AMOLED+%E2%80%A2+Full-App+Glassmorphism" alt="Thikana Features Typing Animation" />
 </a>
 
-<br/>
+<br />
+
+<!-- Tech Stack Badges -->
+
+...
 
 <!-- Tech Stack Badges -->
 
@@ -41,16 +47,6 @@
 | **Theme Engine**              | 4 full themes (**Dark**, **AMOLED**, **Light**, **Glassmorphism**) + 4 accent presets + EN/বাংলা | Personal theme, accent & language preferences synced smoothly across every screen      |
 
 ---
-
-## Local VS Code Setup
-
-### 1. Clean Unused Export Folders (Recommended)
-
-Before installing dependencies or pushing to GitHub, remove temporary export artifacts:
-
-- Delete `.aistudio/` (AI Studio internal metadata)
-- Delete `public/assets/aistudio/` (chat prompt screenshots, if present)
-- Delete `bun.lock` (if using `npm`)
 
 <div align="center">
 
