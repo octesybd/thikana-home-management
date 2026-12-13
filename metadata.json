@@ -1,0 +1,8 @@
+{
+  "name": "Thikana",
+  "description": "Smart Apartment, Housing Society, Security Gate & Tenant Management — Powered by Octesy",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

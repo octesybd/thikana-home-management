@@ -1,0 +1,179 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Obsidian Jade & Champagne Silk Palette + Glassmorphism Theme */
+:root {
+  color-scheme: light;
+  --bg-canvas: #F3F6F5;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #E6ECEA;
+  --text-primary: #0B1311;
+  --text-secondary: #52635E;
+  --border-hairline: rgba(11, 19, 17, 0.08);
+  --brand-primary: #10B981;
+  --brand-accent: #EAB364;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg-canvas: #080B0F;
+  --bg-surface: #11161E;
+  --bg-elevated: #1A212D;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --border-hairline: rgba(248, 250, 252, 0.08);
+  --brand-primary: #10B981;
+  --brand-accent: #EAB364;
+}
+
+.dark.amoled {
+  --bg-canvas: #000000;
+  --bg-surface: #0B0E13;
+  --bg-elevated: #141A23;
+  --text-primary: #FFFFFF;
+  --text-secondary: #9CA3AF;
+  --border-hairline: rgba(255, 255, 255, 0.1);
+}
+
+.dark.glass {
+  --bg-canvas: #050914;
+  --bg-surface: rgba(17, 27, 46, 0.46);
+  --bg-elevated: rgba(255, 255, 255, 0.085);
+  --text-primary: #F8FAFC;
+  --text-secondary: #BDD0E4;
+  --border-hairline: rgba(255, 255, 255, 0.17);
+}
+
+html.glass [class*="bg-[var(--bg-surface)]"] {
+  backdrop-filter: blur(22px) saturate(165%);
+  -webkit-backdrop-filter: blur(22px) saturate(165%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 16px 38px -16px rgba(0, 0, 0, 0.55);
+}
+
+html.glass [class*="bg-[var(--bg-elevated)]"] {
+  backdrop-filter: blur(14px) saturate(145%);
+  -webkit-backdrop-filter: blur(14px) saturate(145%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+html.glass .shadow-2xl[class*="bg-[var(--bg-surface)]"],
+html.glass .shadow-2xl[class*="bg-[var(--bg-canvas)]"] {
+  background-color: rgba(13, 21, 38, 0.78);
+  backdrop-filter: blur(30px) saturate(180%);
+  -webkit-backdrop-filter: blur(30px) saturate(180%);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+html.glass header,
+html.glass aside {
+  background-color: rgba(12, 20, 35, 0.56);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.android-scroll {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+body {
+  font-family: 'Manrope', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  transition: background-color 240ms cubic-bezier(0.16, 1, 0.3, 1), color 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Sora', 'Hind Siliguri', sans-serif;
+}
+
+.font-bangla {
+  font-family: 'Hind Siliguri', 'Manrope', sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(16, 185, 129, 0.05) 25%,
+    rgba(16, 185, 129, 0.14) 50%,
+    rgba(16, 185, 129, 0.05) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+@keyframes glassFloatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -14px, 0) scale(1.06);
+  }
+}
+
+@keyframes glassFloatAlt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1.02);
+  }
+  50% {
+    transform: translate3d(-20px, 16px, 0) scale(0.96);
+  }
+}
+
+.animate-glass-slow {
+  animation: glassFloatSlow 16s ease-in-out infinite;
+}
+
+.animate-glass-alt {
+  animation: glassFloatAlt 20s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-glass-slow,
+  .animate-glass-alt,
+  .animate-shimmer {
+    animation: none;
+  }
+}
