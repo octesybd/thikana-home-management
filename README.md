@@ -1,16 +1,14 @@
 <div align="center">
 
-<!-- Animated SVG Header -->
-<img src="./public/thikana-banner.svg" width="100%" alt="Thikana — Powered by Octesy" />
-
-<br /><br />
+<!-- Animated Main Logo Banner -->
+<img src="./public/thikana-logo-animated.svg" width="100%" alt="Thikana — Powered by Octesy v1.1.5" />
 
 <!-- Animated Typing Tagline -->
 <a href="#">
   <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=20&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=1-Tap+Gate+%26+Visitor+Security+for+Dhaka+Apartments;Multi-Flat+Owner+Suite+%26+Auto-Repeating+Monthly+Bills;Interactive+Bar%2C+Trend+Line+%26+Pie+Chart+Analytics;Light+%E2%80%A2+Dark+%E2%80%A2+AMOLED+%E2%80%A2+Full-App+Glassmorphism" alt="Thikana Features Typing Animation" />
 </a>
 
-<br />
+<br/>
 
 <!-- Tech Stack Badges -->
 

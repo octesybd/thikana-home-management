@@ -1,251 +1,381 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" fill="none" role="img" aria-label="Thikana — Powered by Octesy · Smart Apartment &amp; Society Suite">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" fill="none" role="img" aria-label="Thikana — Powered by Octesy · Smart Apartment &amp; Society Suite v1.1.5">
   <defs>
     <!-- Deep emerald-obsidian canvas -->
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070E0C"/>
-      <stop offset="50%" stop-color="#0C1714"/>
-      <stop offset="100%" stop-color="#070E0C"/>
+      <stop offset="0%" stop-color="#060C0A"/>
+      <stop offset="50%" stop-color="#0B1512"/>
+      <stop offset="100%" stop-color="#060C0A"/>
     </linearGradient>
 
-    <!-- Primary emerald radial aura behind building emblem -->
-    <radialGradient id="emeraldGlow" cx="600" cy="118" r="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.24"/>
-      <stop offset="55%" stop-color="#059669" stop-opacity="0.07"/>
+    <!-- Primary emerald radial aura behind Thikana crest -->
+    <radialGradient id="emeraldGlow" cx="600" cy="114" r="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#059669" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Ambient cyan & warm gold corner glows -->
-    <radialGradient id="cyanGlow" cx="230" cy="85" r="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.11"/>
+    <!-- Ambient cyan & warm champagne-gold corner glows -->
+    <radialGradient id="cyanGlow" cx="220" cy="80" r="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.13"/>
       <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="goldGlow" cx="970" cy="295" r="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#E5A93C" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#E5A93C" stop-opacity="0"/>
+    <radialGradient id="goldGlow" cx="980" cy="300" r="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAB364" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#EAB364" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Hairline gradient rule -->
-    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0"/>
-      <stop offset="28%" stop-color="#0EA5E9" stop-opacity="0.6"/>
-      <stop offset="50%" stop-color="#10B981" stop-opacity="0.9"/>
-      <stop offset="72%" stop-color="#E5A93C" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#E5A93C" stop-opacity="0"/>
+    <!-- Outer housing & inner chamfered obsidian crest gradients (matched to ThikanaLogo) -->
+    <linearGradient id="outerHousingGrad" x1="-61" y1="-61" x2="61" y2="61" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17202B"/>
+      <stop offset="55%" stop-color="#111722"/>
+      <stop offset="100%" stop-color="#0B1017"/>
+    </linearGradient>
+    <linearGradient id="outerHousingRim" x1="-61" y1="-61" x2="61" y2="61" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="rgba(110, 231, 183, 0.22)"/>
+      <stop offset="50%" stop-color="rgba(255, 255, 255, 0.08)"/>
+      <stop offset="100%" stop-color="rgba(234, 179, 100, 0.18)"/>
     </linearGradient>
 
-    <!-- Tower gradients -->
-    <linearGradient id="centerTowerGrad" x1="600" y1="62" x2="600" y2="176" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="100%" stop-color="#059669"/>
+    <linearGradient id="crestBgGrad" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A2433"/>
+      <stop offset="55%" stop-color="#0E141D"/>
+      <stop offset="100%" stop-color="#070A0E"/>
     </linearGradient>
-    <linearGradient id="sideTowerGrad" x1="0" y1="84" x2="0" y2="176" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F766E"/>
-      <stop offset="100%" stop-color="#064E3B"/>
+    <linearGradient id="crestRimGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="rgba(110, 231, 183, 0.65)"/>
+      <stop offset="50%" stop-color="rgba(255, 255, 255, 0.16)"/>
+      <stop offset="100%" stop-color="rgba(234, 179, 100, 0.55)"/>
+    </linearGradient>
+    <radialGradient id="crestCoreGlow" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Jade chevron roof & champagne-gold keystone gradients -->
+    <linearGradient id="jadeGrad" x1="12" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="48%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="22" y1="14" x2="44" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="45%" stop-color="#EAB364"/>
+      <stop offset="100%" stop-color="#C27803"/>
+    </linearGradient>
+    <radialGradient id="diamondHalo" cx="32" cy="23.5" r="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#EAB364" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Specular diagonal glass sheen clipped to inner crest -->
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#6EE7B7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="innerCrestClip">
+      <rect x="3.5" y="3.5" width="57" height="57" rx="17"/>
+    </clipPath>
+
+    <!-- Crisp white-to-mint headline gradient -->
+    <linearGradient id="textGrad" x1="460" y1="205" x2="740" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#A7F3D0"/>
     </linearGradient>
 
-    <!-- Subtle architectural blueprint dot grid -->
-    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#34D399" fill-opacity="0.06"/>
+    <!-- Top & bottom shimmering hairline rule -->
+    <linearGradient id="lineGrad" x1="110" y1="0" x2="1090" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#10B981" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#EAB364" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#10B981" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Subtle architectural dot matrix -->
+    <pattern id="dotGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#10B981" fill-opacity="0.11"/>
     </pattern>
 
-    <!-- Soft drop shadow -->
-    <filter id="towerShadow" x="-25%" y="-25%" width="150%" height="150%">
-      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.52"/>
-    </filter>
-
-    <clipPath id="frameClip">
-      <rect x="4" y="4" width="1192" height="372" rx="24"/>
+    <!-- Typewriter clip mask for "Thikana" -->
+    <clipPath id="typeClip">
+      <rect class="type-rect" x="456" y="196" width="288" height="88"/>
     </clipPath>
+
+    <!-- Soft glow filter for crest elements & cursor -->
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
   <style>
-    .tower-float {
-      animation: floatTower 5.2s ease-in-out infinite;
-      transform-origin: 600px 120px;
+    /* Ambient aurora corner glows */
+    @keyframes auroraBreath {
+      0%, 100% { opacity: 0.72; transform: scale(1); }
+      50%      { opacity: 1;    transform: scale(1.06); }
     }
-    .wing-left {
-      animation: swayLeft 5.2s ease-in-out infinite;
-      transform-origin: 545px 144px;
-    }
-    .wing-right {
-      animation: swayRight 5.2s ease-in-out infinite;
-      transform-origin: 655px 144px;
-    }
-    .gate-ring-1 { animation: gatePulse 4.8s ease-out 0.0s infinite; transform-origin: 600px 120px; }
-    .gate-ring-2 { animation: gatePulse 4.8s ease-out 1.6s infinite; transform-origin: 600px 120px; }
-    .gate-ring-3 { animation: gatePulse 4.8s ease-out 3.2s infinite; transform-origin: 600px 120px; }
+    .aurora-emerald { transform-origin: 600px 114px; animation: auroraBreath 5.6s ease-in-out infinite; }
+    .aurora-cyan    { transform-origin: 220px 80px;  animation: auroraBreath 7.2s ease-in-out infinite 1s; }
+    .aurora-gold    { transform-origin: 980px 300px; animation: auroraBreath 6.4s ease-in-out infinite 2s; }
 
-    .win-a { animation: winGlow 3.6s ease-in-out 0.0s infinite; }
-    .win-b { animation: winGlow 3.6s ease-in-out 0.9s infinite; }
-    .win-c { animation: winGlow 3.6s ease-in-out 1.8s infinite; }
-    .glow-pulse { animation: auraBreath 5.2s ease-in-out infinite; }
-
-    @keyframes floatTower {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
+    /* Whole double-squircle Thikana crest levitation */
+    @keyframes crestFloat {
+      0%, 100% { transform: translate(600px, 114px) translateY(0px); }
+      50%      { transform: translate(600px, 114px) translateY(-6px); }
     }
-    @keyframes swayLeft {
-      0%, 100% { transform: translateX(0px) translateY(0px); }
-      50% { transform: translateX(-3px) translateY(2px); }
-    }
-    @keyframes swayRight {
-      0%, 100% { transform: translateX(0px) translateY(0px); }
-      50% { transform: translateX(3px) translateY(2px); }
-    }
-    @keyframes gatePulse {
-      0% { transform: scale(0.68); opacity: 0.42; }
-      100% { transform: scale(1.52); opacity: 0; }
-    }
-    @keyframes winGlow {
-      0%, 100% { opacity: 0.95; }
-      50% { opacity: 0.42; }
-    }
-    @keyframes auraBreath {
-      0%, 100% { opacity: 0.8; }
-      50% { opacity: 1; }
+    .crest-float {
+      animation: crestFloat 4.6s ease-in-out infinite;
     }
 
-    /* Continuous looping typewriter animation for "Thikana" (5.2s cycle) */
-    .tw-char {
-      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
-      font-size: 68px;
-      font-weight: 800;
-      opacity: 0;
+    /* Radiating smart-gate sonar rings behind crest */
+    @keyframes ringExpand {
+      0%   { transform: scale(1);    opacity: 0.52; }
+      75%  { opacity: 0.12; }
+      100% { transform: scale(1.75); opacity: 0; }
     }
-    .tw-1 { animation: show1 5.2s steps(1, end) infinite; }
-    .tw-2 { animation: show2 5.2s steps(1, end) infinite; }
-    .tw-3 { animation: show3 5.2s steps(1, end) infinite; }
-    .tw-4 { animation: show4 5.2s steps(1, end) infinite; }
-    .tw-5 { animation: show5 5.2s steps(1, end) infinite; }
-    .tw-6 { animation: show6 5.2s steps(1, end) infinite; }
-    .tw-7 { animation: show7 5.2s steps(1, end) infinite; }
+    .gate-ring-1 { transform-origin: 0px 0px; animation: ringExpand 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .gate-ring-2 { transform-origin: 0px 0px; animation: ringExpand 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite 1.2s; }
+    .gate-ring-3 { transform-origin: 0px 0px; animation: ringExpand 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite 2.4s; }
 
-    @keyframes show1 { 0%, 92% { opacity: 0; } 5%, 91.9% { opacity: 1; } }
-    @keyframes show2 { 0%, 88% { opacity: 0; } 10%, 87.9% { opacity: 1; } }
-    @keyframes show3 { 0%, 84% { opacity: 0; } 15%, 83.9% { opacity: 1; } }
-    @keyframes show4 { 0%, 80% { opacity: 0; } 20%, 79.9% { opacity: 1; } }
-    @keyframes show5 { 0%, 76% { opacity: 0; } 25%, 75.9% { opacity: 1; } }
-    @keyframes show6 { 0%, 72% { opacity: 0; } 30%, 71.9% { opacity: 1; } }
-    @keyframes show7 { 0%, 68% { opacity: 0; } 35%, 67.9% { opacity: 1; } }
-
-    .tw-cursor-track {
-      animation: cursorMove 5.2s steps(1, end) infinite;
+    /* Rotating orbital arc around crest */
+    @keyframes orbitSpin {
+      0%   { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
     }
-    .tw-cursor-blink {
-      animation: cursorBlink 0.9s steps(2, start) infinite;
+    .orbit-cw  { transform-origin: 0px 0px; animation: orbitSpin 26s linear infinite; }
+    .orbit-ccw { transform-origin: 0px 0px; animation: orbitSpin 34s linear infinite reverse; }
+
+    /* Specular glass sweep across inner obsidian crest */
+    @keyframes glassSweep {
+      0%, 62% { transform: translateX(-80px) skewX(-22deg); opacity: 0; }
+      72%     { opacity: 0.9; }
+      92%     { transform: translateX(115px) skewX(-22deg); opacity: 0; }
+      100%    { transform: translateX(115px) skewX(-22deg); opacity: 0; }
+    }
+    .crest-sheen {
+      animation: glassSweep 5.4s ease-in-out infinite;
+    }
+
+    /* Jade chevron roof energy trace */
+    @keyframes roofPulse {
+      0%, 100% { stroke-opacity: 0.92; filter: drop-shadow(0 0 2px rgba(16, 185, 129, 0.25)); }
+      50%      { stroke-opacity: 1;    filter: drop-shadow(0 0 6px rgba(110, 231, 183, 0.65)); }
+    }
+    .roof-chevron {
+      animation: roofPulse 3.4s ease-in-out infinite;
+    }
+
+    /* Champagne-gold Apex Diamond beacon pulse */
+    @keyframes diamondBeacon {
+      0%, 100% { transform: scale(1);    opacity: 0.94; }
+      50%      { transform: scale(1.18); opacity: 1; }
+    }
+    .apex-diamond {
+      transform-origin: 32px 23.5px;
+      animation: diamondBeacon 2.8s ease-in-out infinite;
+    }
+    @keyframes haloPulse {
+      0%, 100% { transform: scale(0.85); opacity: 0.35; }
+      50%      { transform: scale(1.45); opacity: 0.85; }
+    }
+    .diamond-halo {
+      transform-origin: 32px 23.5px;
+      animation: haloPulse 2.8s ease-in-out infinite;
+    }
+
+    /* Sculptural gold "T" keystone subtle breath */
+    @keyframes keystoneBreath {
+      0%, 100% { transform: translateY(0px); opacity: 0.95; }
+      50%      { transform: translateY(-0.6px); opacity: 1; }
+    }
+    .gold-keystone {
+      animation: keystoneBreath 3.8s ease-in-out infinite;
+    }
+
+    /* Flanking white pillars staggered lift */
+    @keyframes pillarBreath {
+      0%, 100% { transform: translateY(0px); opacity: 0.9; }
+      50%      { transform: translateY(-0.9px); opacity: 0.98; }
+    }
+    .pillar-left  { animation: pillarBreath 3.8s ease-in-out infinite 0.15s; }
+    .pillar-right { animation: pillarBreath 3.8s ease-in-out infinite 0.35s; }
+
+    /* Drifting ambient sky motes */
+    @keyframes moteDrift {
+      0%, 100% { transform: translateY(0px) scale(1);   opacity: 0.28; }
+      50%      { transform: translateY(-10px) scale(1.25); opacity: 0.78; }
+    }
+    .mote-1 { animation: moteDrift 4.8s ease-in-out infinite 0.2s; }
+    .mote-2 { animation: moteDrift 5.6s ease-in-out infinite 1.1s; }
+    .mote-3 { animation: moteDrift 4.2s ease-in-out infinite 2.3s; }
+    .mote-4 { animation: moteDrift 6.0s ease-in-out infinite 0.7s; }
+    .mote-5 { animation: moteDrift 5.0s ease-in-out infinite 1.8s; }
+    .mote-6 { animation: moteDrift 4.5s ease-in-out infinite 2.9s; }
+
+    /* Top and bottom hairline pulse */
+    @keyframes ruleShimmer {
+      0%, 100% { opacity: 0.55; }
+      50%      { opacity: 1; }
+    }
+    .rule-shimmer { animation: ruleShimmer 4s ease-in-out infinite; }
+
+    /* Continuous looping typewriter "Thikana" (6.4s cycle) */
+    @keyframes typeWord {
+      0%,  5%  { width: 0px; }
+      11%      { width: 46px; }   /* T */
+      17%      { width: 88px; }   /* Th */
+      23%      { width: 112px; }  /* Thi */
+      29%      { width: 152px; }  /* Thik */
+      35%      { width: 194px; }  /* Thika */
+      41%      { width: 238px; }  /* Thikan */
+      47%, 78% { width: 288px; }  /* Thikana */
+      90%,100% { width: 0px; }    /* Reset smoothly */
+    }
+    .type-rect {
+      animation: typeWord 6.4s cubic-bezier(0.25, 0.8, 0.25, 1) infinite;
     }
 
     @keyframes cursorMove {
-      0%   { transform: translateX(468px); }
-      5%   { transform: translateX(513px); }
-      10%  { transform: translateX(553px); }
-      15%  { transform: translateX(574px); }
-      20%  { transform: translateX(613px); }
-      25%  { transform: translateX(652px); }
-      30%  { transform: translateX(693px); }
-      35%  { transform: translateX(735px); }
-      68%  { transform: translateX(693px); }
-      72%  { transform: translateX(652px); }
-      76%  { transform: translateX(613px); }
-      80%  { transform: translateX(574px); }
-      84%  { transform: translateX(553px); }
-      88%  { transform: translateX(513px); }
-      92%  { transform: translateX(468px); }
-      100% { transform: translateX(468px); }
+      0%,  5%  { transform: translateX(474px); }
+      11%      { transform: translateX(516px); }
+      17%      { transform: translateX(556px); }
+      23%      { transform: translateX(580px); }
+      29%      { transform: translateX(618px); }
+      35%      { transform: translateX(658px); }
+      41%      { transform: translateX(700px); }
+      47%, 78% { transform: translateX(736px); }
+      90%,100% { transform: translateX(474px); }
     }
     @keyframes cursorBlink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0; }
+      0%, 49%  { opacity: 1; }
+      50%,100% { opacity: 0.14; }
+    }
+    .type-cursor {
+      animation:
+        cursorMove 6.4s cubic-bezier(0.25, 0.8, 0.25, 1) infinite,
+        cursorBlink 0.78s steps(1, end) infinite;
+    }
+
+    /* Subtitle + v1.1.5 emerald beacon shimmer */
+    @keyframes subFade {
+      0%, 100% { opacity: 0.82; }
+      50%      { opacity: 1; }
+    }
+    .subtitle-line {
+      animation: subFade 4.4s ease-in-out infinite;
+    }
+    @keyframes versionGlow {
+      0%, 100% { fill: #34D399; }
+      50%      { fill: #6EE7B7; }
+    }
+    .version-highlight {
+      animation: versionGlow 2.8s ease-in-out infinite;
     }
 
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation: none !important; }
-      .tw-char { opacity: 1 !important; }
-      .tw-cursor-track { transform: translateX(735px); }
+      .aurora-emerald, .aurora-cyan, .aurora-gold,
+      .crest-float, .gate-ring-1, .gate-ring-2, .gate-ring-3,
+      .orbit-cw, .orbit-ccw, .crest-sheen, .roof-chevron,
+      .apex-diamond, .diamond-halo, .gold-keystone,
+      .pillar-left, .pillar-right,
+      .mote-1, .mote-2, .mote-3, .mote-4, .mote-5, .mote-6,
+      .rule-shimmer, .type-rect, .type-cursor,
+      .subtitle-line, .version-highlight {
+        animation: none !important;
+      }
+      .type-rect { width: 288px !important; }
+      .type-cursor { opacity: 0 !important; }
     }
   </style>
 
-  <!-- Clipped Banner Surface -->
-  <g clip-path="url(#frameClip)">
-    <rect x="4" y="4" width="1192" height="372" rx="24" fill="url(#bgGrad)"/>
-    <rect x="4" y="4" width="1192" height="372" fill="url(#dotGrid)"/>
-    <rect x="4" y="4" width="1192" height="372" fill="url(#emeraldGlow)" class="glow-pulse"/>
-    <rect x="4" y="4" width="1192" height="372" fill="url(#cyanGlow)"/>
-    <rect x="4" y="4" width="1192" height="372" fill="url(#goldGlow)"/>
+  <!-- Canvas & ambient background -->
+  <rect width="1200" height="380" rx="20" fill="url(#bgGrad)"/>
+  <rect width="1200" height="380" rx="20" fill="url(#dotGrid)"/>
+  <ellipse class="aurora-cyan" cx="220" cy="80" rx="270" ry="180" fill="url(#cyanGlow)"/>
+  <ellipse class="aurora-gold" cx="980" cy="300" rx="270" ry="180" fill="url(#goldGlow)"/>
+  <circle class="aurora-emerald" cx="600" cy="114" r="270" fill="url(#emeraldGlow)"/>
 
-    <!-- Top accent hairline -->
-    <rect x="4" y="4" width="1192" height="2" fill="url(#lineGrad)" opacity="0.7"/>
+  <!-- Drifting ambient architectural light motes -->
+  <circle class="mote-1" cx="195" cy="148" r="2.2" fill="#34D399"/>
+  <circle class="mote-2" cx="290" cy="245" r="1.8" fill="#38BDF8"/>
+  <circle class="mote-3" cx="430" cy="74"  r="2.0" fill="#EAB364"/>
+  <circle class="mote-4" cx="772" cy="82"  r="2.0" fill="#34D399"/>
+  <circle class="mote-5" cx="910" cy="236" r="2.2" fill="#EAB364"/>
+  <circle class="mote-6" cx="1010" cy="132" r="1.8" fill="#6EE7B7"/>
 
-    <!-- Radiating smart-gate security rings -->
-    <circle cx="600" cy="120" r="88" stroke="#10B981" stroke-width="1.25" stroke-opacity="0.45" class="gate-ring-1"/>
-    <circle cx="600" cy="120" r="88" stroke="#0EA5E9" stroke-width="1.1" stroke-opacity="0.34" class="gate-ring-2"/>
-    <circle cx="600" cy="120" r="88" stroke="#E5A93C" stroke-width="1.0" stroke-opacity="0.28" class="gate-ring-3"/>
+  <!-- Top & Bottom gradient hairlines -->
+  <rect class="rule-shimmer" x="110" y="14"  width="980" height="1.5" rx="0.75" fill="url(#lineGrad)"/>
+  <rect class="rule-shimmer" x="110" y="364" width="980" height="1.5" rx="0.75" fill="url(#lineGrad)"/>
 
-    <!-- Centered Multi-Flat Apartment & Smart Gate Emblem -->
-    <g class="tower-float" filter="url(#towerShadow)">
-      <!-- Left residential wing -->
-      <g class="wing-left">
-        <rect x="524" y="96" width="42" height="80" rx="10" fill="url(#sideTowerGrad)" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.2"/>
-        <rect x="534" y="110" width="10" height="10" rx="2.5" fill="#A7F3D0" class="win-b"/>
-        <rect x="534" y="128" width="10" height="10" rx="2.5" fill="#FDE68A" class="win-a"/>
-        <rect x="534" y="146" width="10" height="10" rx="2.5" fill="#A7F3D0" class="win-c"/>
-      </g>
+  <!-- Center Stage: Main Thikana Double-Squircle Crest (matched to ThikanaLogo) -->
+  <g class="crest-float">
+    <!-- Radiating Smart-Gate Sonar Rings -->
+    <rect class="gate-ring-1" x="-61" y="-61" width="122" height="122" rx="28" stroke="#10B981" stroke-width="1.35"/>
+    <rect class="gate-ring-2" x="-61" y="-61" width="122" height="122" rx="28" stroke="#34D399" stroke-width="1.15"/>
+    <circle class="gate-ring-3" cx="0" cy="0" r="64" stroke="#EAB364" stroke-width="1"/>
 
-      <!-- Right residential wing -->
-      <g class="wing-right">
-        <rect x="634" y="96" width="42" height="80" rx="10" fill="url(#sideTowerGrad)" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.2"/>
-        <rect x="656" y="110" width="10" height="10" rx="2.5" fill="#FDE68A" class="win-c"/>
-        <rect x="656" y="128" width="10" height="10" rx="2.5" fill="#A7F3D0" class="win-a"/>
-        <rect x="656" y="146" width="10" height="10" rx="2.5" fill="#A7F3D0" class="win-b"/>
-      </g>
-
-      <!-- Center primary apartment tower -->
-      <rect x="560" y="64" width="80" height="114" rx="16" fill="url(#centerTowerGrad)"/>
-      <rect x="561" y="65" width="78" height="112" rx="15" stroke="#ECFDF5" stroke-opacity="0.42" stroke-width="1.4"/>
-
-      <!-- Illuminated multi-flat windows -->
-      <rect x="576" y="84" width="18" height="13" rx="3.5" fill="#06281E" fill-opacity="0.72" class="win-a"/>
-      <rect x="606" y="84" width="18" height="13" rx="3.5" fill="#FEF3C7" fill-opacity="0.92" class="win-b"/>
-
-      <rect x="576" y="106" width="18" height="13" rx="3.5" fill="#FEF3C7" fill-opacity="0.90" class="win-c"/>
-      <rect x="606" y="106" width="18" height="13" rx="3.5" fill="#06281E" fill-opacity="0.72" class="win-a"/>
-
-      <rect x="576" y="128" width="18" height="13" rx="3.5" fill="#06281E" fill-opacity="0.72" class="win-b"/>
-      <rect x="606" y="128" width="18" height="13" rx="3.5" fill="#06281E" fill-opacity="0.72" class="win-c"/>
-
-      <!-- Smart society entrance arch -->
-      <path d="M587 178V157C587 149.82 592.82 144 600 144C607.18 144 613 149.82 613 157V178H587Z" fill="#05231A"/>
-      <circle cx="600" cy="158" r="3" fill="#E5A93C"/>
-
-      <!-- Subtle baseline plaza strip -->
-      <rect x="514" y="176" width="172" height="3.5" rx="1.75" fill="#34D399" fill-opacity="0.55"/>
+    <!-- Fine counter-rotating orbital accent arcs -->
+    <g class="orbit-cw" opacity="0.42">
+      <circle cx="0" cy="0" r="82" stroke="#10B981" stroke-width="1" stroke-dasharray="6 14 2 14"/>
+      <circle cx="82" cy="0" r="2.5" fill="#6EE7B7"/>
+      <circle cx="-82" cy="0" r="2" fill="#EAB364"/>
+    </g>
+    <g class="orbit-ccw" opacity="0.28">
+      <circle cx="0" cy="0" r="95" stroke="#EAB364" stroke-width="0.9" stroke-dasharray="2 18"/>
     </g>
 
-    <!-- Continuous Typewriter Wordmark: "Thikana" -->
-    <g aria-label="Thikana">
-      <text x="492" y="272" text-anchor="middle" fill="#F2FBF7" class="tw-char tw-1">T</text>
-      <text x="533" y="272" text-anchor="middle" fill="#F2FBF7" class="tw-char tw-2">h</text>
-      <text x="563" y="272" text-anchor="middle" fill="#F2FBF7" class="tw-char tw-3">i</text>
-      <text x="594" y="272" text-anchor="middle" fill="#10B981" class="tw-char tw-4">k</text>
-      <text x="633" y="272" text-anchor="middle" fill="#10B981" class="tw-char tw-5">a</text>
-      <text x="673" y="272" text-anchor="middle" fill="#10B981" class="tw-char tw-6">n</text>
-      <text x="712" y="272" text-anchor="middle" fill="#10B981" class="tw-char tw-7">a</text>
+    <!-- Outer Obsidian Squircle Housing (matches screenshot halo) -->
+    <rect x="-61" y="-61" width="122" height="122" rx="28" fill="url(#outerHousingGrad)" stroke="url(#outerHousingRim)" stroke-width="1.4"/>
 
-      <!-- Moving blinking cursor -->
-      <g class="tw-cursor-track">
-        <rect x="0" y="220" width="4.5" height="58" rx="2.25" fill="#E5A93C" class="tw-cursor-blink"/>
+    <!-- Inner Chamfered Obsidian Crest (64x64 scaled 1.4375x -> 92x92 centered at 0,0) -->
+    <g transform="translate(-46, -46) scale(1.4375)">
+      <!-- Obsidian Badge Base & Rim -->
+      <rect x="3.5" y="3.5" width="57" height="57" rx="17" fill="url(#crestBgGrad)" stroke="url(#crestRimGrad)" stroke-width="1.5"/>
+
+      <!-- Subtle Core Emerald Aura -->
+      <circle cx="32" cy="30" r="21" fill="url(#crestCoreGlow)"/>
+
+      <!-- Diagonal Specular Glass Sheen Sweep -->
+      <g clip-path="url(#innerCrestClip)">
+        <rect class="crest-sheen" x="-16" y="0" width="26" height="68" fill="url(#sheenGrad)"/>
       </g>
+
+      <!-- Emerald Roof Chevron -->
+      <path class="roof-chevron" d="M14 31L32 14.5L50 31" stroke="url(#jadeGrad)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Flanking Geometric White/Silver Pillars -->
+      <path class="pillar-left" d="M18.5 32.5V46C18.5 47.66 19.84 49 21.5 49H25.5V35.5H18.5" fill="rgba(248, 250, 252, 0.92)"/>
+      <path class="pillar-right" d="M45.5 32.5V46C45.5 47.66 44.16 49 42.5 49H38.5V35.5H45.5" fill="rgba(248, 250, 252, 0.92)"/>
+
+      <!-- Sculptural Champagne-Gold "T" Keystone -->
+      <path class="gold-keystone" d="M24.5 29.5H39.5V34H34.25V49H29.75V34H24.5V29.5Z" fill="url(#goldGrad)"/>
+
+      <!-- Apex Diamond Beacon + Warm Halo -->
+      <circle class="diamond-halo" cx="32" cy="23.5" r="8" fill="url(#diamondHalo)"/>
+      <path class="apex-diamond" d="M32 20L35.5 23.5L32 27L28.5 23.5L32 20Z" fill="url(#goldGrad)"/>
     </g>
-
-    <!-- Clean Centered Subtitle -->
-    <text x="600" y="320" text-anchor="middle" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="500" letter-spacing="0.4" fill="#A7C4BA">
-      Powered by Octesy  •  Smart Apartment &amp; Society Suite  •  v1.0.0
-    </text>
-
-    <!-- Bottom ambient gradient rule -->
-    <rect x="180" y="362" width="840" height="2" rx="1" fill="url(#lineGrad)" opacity="0.55"/>
   </g>
 
-  <!-- Crisp outer border -->
-  <rect x="4" y="4" width="1192" height="372" rx="24" stroke="#163028" stroke-width="1.5"/>
+  <!-- Centered Typewriter Wordmark ("Thikana") -->
+  <g clip-path="url(#typeClip)">
+    <text x="600" y="264" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.2" fill="url(#textGrad)">Thikana</text>
+  </g>
+
+  <!-- Blinking Champagne-Gold Typewriter Cursor -->
+  <rect class="type-cursor" x="0" y="210" width="4" height="58" rx="2" fill="#EAB364" filter="url(#softGlow)"/>
+
+  <!-- Clean Tagline & Version 1.1.5 -->
+  <text class="subtitle-line" x="600" y="314" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="500" letter-spacing="1.2">
+    <tspan fill="#EAB364" font-weight="600">Powered by Octesy</tspan>
+    <tspan fill="#475569">  •  </tspan>
+    <tspan fill="#94A3B8">Smart Apartment &amp; Society Suite</tspan>
+    <tspan fill="#475569">  •  </tspan>
+    <tspan class="version-highlight" fill="#34D399" font-weight="700">v1.1.5</tspan>
+  </text>
 </svg>
